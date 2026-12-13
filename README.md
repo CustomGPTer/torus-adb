@@ -1,9 +1,36 @@
-# Torus ADB
+<p align="center"><img src="screens/torus-adb-icon.svg" width="96" height="96" alt="Torus ADB icon"></p>
 
-Torus ADB runs on your phone and manages the preinstalled apps on your Android TV or Google TV over your home Wi-Fi, using the TV's own Wireless debugging. Check what's there, disable or remove apps you don't use, and restore them later. No adverts, no account and no tracking.
+<h1 align="center">Torus ADB</h1>
 
-Developed by Jonathan Jackson.
+<p align="center"><b>Tidy your TV's preinstalled apps from your phone.</b><br>A free Android app. No adverts, no tracking.</p>
 
-More at [torusapps.com/torus-adb](https://torusapps.com/torus-adb/). This repository holds the app's releases. The app file is in [Releases](https://github.com/CustomGPTer/torus-adb/releases).
+<p align="center"><a href="https://torusapps.com/torus-adb/"><b>Download Torus ADB APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/torus-adb/privacy/">Privacy policy</a></p>
+
+<p align="center"><img src="screens/torus-adb-1.webp" width="220" alt="Torus ADB screen 1"> <img src="screens/torus-adb-2.webp" width="220" alt="Torus ADB screen 2"> <img src="screens/torus-adb-3.webp" width="220" alt="Torus ADB screen 3"></p>
+
+## About Torus ADB
+
+Torus ADB runs on your phone and manages the preinstalled apps on your Android TV or Google TV over your home Wi-Fi, using the TV's own Wireless debugging. Pair once, then disable, remove or restore apps, one at a time or in a batch, with undo. A practice TV lets you try everything first. No adverts, no account and no tracking.
+
+## Download the Torus ADB APK
+
+- **Official download:** [torusapps.com/torus-adb](https://torusapps.com/torus-adb/), with the app's screens, release notes and privacy X-ray.
+- **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/torus-adb/releases).
+- **Needs:** Android 10 or later. **Works on:** phones, tablets, foldables.
+- **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
+
+## Privacy
+
+| Adverts | Trackers | Internet access |
+| :---: | :---: | :---: |
+| None | None | Yes |
+
+Full details: [privacy policy](https://torusapps.com/torus-adb/privacy/) and [terms of use](https://torusapps.com/torus-adb/terms/).
+
+## Source code and licences
 
 Torus ADB includes the SPAKE2 library, which is under the GNU Lesser General Public License v3. Its complete corresponding source is attached to every release.
+
+---
+
+Torus ADB is developed by Jonathan Jackson and is one of the free Android apps at [Torus Apps](https://torusapps.com/), all with no adverts and no tracking. Questions: [hello@torusapps.com](mailto:hello@torusapps.com).
