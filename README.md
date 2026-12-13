@@ -12,6 +12,27 @@
 
 Torus ADB runs on your phone and manages the preinstalled apps on your Android TV or Google TV over your home Wi-Fi, using the TV's own Wireless debugging. Pair once, then disable, remove or restore apps, one at a time or in a batch, with undo. A practice TV lets you try everything first. No adverts, no account and no tracking.
 
+### Managing apps
+
+- **Disable and re-enable:** Switch off preinstalled apps you don't use, and switch them back on.
+- **Remove and restore:** Remove an app for the TV's user while the factory copy stays on the TV, so it can be restored.
+- **Batch changes:** Review every selected app first, stop after the current one, and see what was confirmed, uncertain or skipped.
+- **Protected apps:** Core parts of Android, the Home screen, accessibility services and the keyboard are protected.
+
+### Safe and careful
+
+- **Checked connection:** A saved TV's key is checked before any command is sent.
+- **View-only mode:** Look at a TV's apps with changes switched off.
+- **Activity with undo:** Undo and restore when the TV still matches the recorded change.
+- **Practice TV:** Try pairing, disabling and restoring on a sample TV that connects to nothing.
+
+### Getting set up
+
+- **Illustrated guide:** Step-by-step help for Developer options and Wireless debugging.
+- **Find TV:** Finds the TV's pairing address on your network, or type it in.
+- **Connection diagnostics:** Checks the address, Android version and active user, with common fixes.
+- **Several TVs:** Save more than one TV and switch between them.
+
 ## Download the Torus ADB APK
 
 - **Official download:** [torusapps.com/torus-adb](https://torusapps.com/torus-adb/), with the app's screens, release notes and privacy X-ray.
